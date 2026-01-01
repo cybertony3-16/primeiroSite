@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template - Utilizar como modelo</title>
+    <style>
+        table{
+            -webkit-box-shadow: 10px 7px 15px 11px #000000; 
+            box-shadow: 10px 7px 15px 11px #000000;
+            border: solid 1px gray;
+        }
+        table thead th{
+            background-color: black;
+            color: white;
+        }
+        table tbody tr:nth-child(even) td{
+            background-color: #f1f1f1;
+        }
+        table tbody :hover td{
+            background-color: #E9E9E9;
+        }
+        table tfoot td{
+            background-color: lightgray;
+        }
+    </style>
+    <link rel="stylesheet" href="base.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <!-- Aqui vai o seu menu -->
+            <ul>
+                <li><a href="1paginaPrincipal.html">Página Principal</a></li>
+            </ul>           
+            <ul>
+                <li><a href="2sobreClinica.html" title="sobre a clinica" target="_self">Sobre Nós</a></li>
+            </ul>
+            <ul>
+                <li><a href="3horarioDeAtendimento.html" target="_self">Atendimento</a></li>
+            </ul>
+            <ul>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header" style="text-align: center;">
+                
+                <!-- Aqui vai o seu header -->
+                <img src="atendimento.jpg" alt="clinica medica" width="300" />
+            </div>
+    
+            <div class="content">
+                
+                <table width="500" align="center"> 
+                    <thead>
+                        <tr>
+                            <th colspan="4">Marque sua consulta conosco!!</th>
+                        </tr>
+                    </thead>
+                    <thead>
+                        <tr>
+                            <th>Serviços</th>
+                            <th>Segunda a Sexta</th>
+                            <th>Sábados</th>
+                            <th>Feriados</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Clínica geral</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 14h</td>
+                            <td>08h - 14h</td>
+                        </tr>
+                        <tr>
+                            <td>Psicologia</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 14h</td>
+                            <td>08h - 14h</td>
+                        </tr>
+                        <tr>
+                            <td>Pediatria</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 18h</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>Oftalmologia</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 18h</td>
+                            <td>-</td>
+                        </tr>
+                    </tbody> 
+                </table>
+                <a href="1paginaPrincipal.html"></a><br>
+               
+            </div>
+    
+            <div class="footer">
+                <h3>LIGUE E FALE COM UM DE NOSSOS ATENDENTES</h3>           
+                <img src="zap.jpg" alt="imagem whatsapp" width="60" />
+                <p><i>11 4456 8978</i></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
